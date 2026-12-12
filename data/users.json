@@ -1,0 +1,41 @@
+{
+  "1141312644683419668": {
+    "name": "softvipper843",
+    "coins": 343,
+    "xp": 853,
+    "last_daily": 0,
+    "last_work": 1789479033,
+    "achievement_ids": [
+      "first_rob",
+      "first_work"
+    ],
+    "inventory": [],
+    "events_seen": 0,
+    "rob_successes": 14
+  },
+  "1248603745244418102": {
+    "name": "bloodedvr",
+    "coins": 84,
+    "xp": 1015,
+    "last_daily": 0,
+    "last_work": 1789408057,
+    "achievement_ids": [
+      "first_rob",
+      "first_work"
+    ],
+    "inventory": [],
+    "events_seen": 0,
+    "rob_successes": 16
+  },
+  "1379461628080164907": {
+    "name": "hoshi_dn",
+    "coins": 69,
+    "xp": 20,
+    "last_daily": 0,
+    "last_work": 0,
+    "achievement_ids": [],
+    "inventory": [],
+    "events_seen": 0,
+    "rob_successes": 0
+  }
+}
